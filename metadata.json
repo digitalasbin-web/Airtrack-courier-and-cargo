@@ -1,0 +1,6 @@
+{
+  "name": "AirTrack Courier & Cargo",
+  "description": "Global logistics, parcel tracking, rate calculator, and customer dashboard",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
